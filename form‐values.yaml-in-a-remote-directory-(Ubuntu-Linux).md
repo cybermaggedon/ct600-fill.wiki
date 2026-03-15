@@ -17,7 +17,7 @@ pip install reportlab
 ## Run
 ```
 cd ct600-fill
-python scripts/ct600-fill --ct600 CT600-2025-v3.pdf --spec spec-ct600-2025-v3.json --input ../my-accounts/form-values.yaml --output ../output.pdf
+python ct600_fill --ct600 CT600-2025-v3.pdf --spec spec-ct600-2025-v3.json --input ../my-accounts/form-values.yaml --output ../output.pdf
 ```
 ## Output
 output is in ../output.pdf
